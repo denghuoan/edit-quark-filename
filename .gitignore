@@ -1,0 +1,5 @@
+.browser-profile/
+rename_failures.json
+__pycache__/
+.venv/
+.idea/

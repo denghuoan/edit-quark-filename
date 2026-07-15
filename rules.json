@@ -1,0 +1,32 @@
+{
+  "url": "https://pan.quark.cn/",
+  "browser_profile": ".browser-profile",
+  "browser_channel": "chrome",
+  "interval_seconds": 0.8,
+  "rule": {
+    "only_if_contains": "",
+    "replacements": [
+      {"from": "要删除的文字", "to": ""}
+    ],
+    "regex": {
+      "pattern": "",
+      "replacement": ""
+    },
+    "prefix": "武则天",
+    "suffix": "",
+    "preserve_extension": true,
+    "numbering": {
+      "enabled": false,
+      "start": 1,
+      "width": 3,
+      "separator": "_",
+      "position": "prefix"
+    }
+  },
+  "selectors": {
+    "file_row": "[class*='ant-table-row'], [element='tr']",
+    "file_name": "[class*='filename-text'], [class*='filename']",
+    "rename_menu": "text=重命名",
+    "rename_input": "[class*='input-edit'], [element='input']"
+  }
+}
