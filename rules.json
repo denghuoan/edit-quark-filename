@@ -6,13 +6,13 @@
   "rule": {
     "only_if_contains": "",
     "replacements": [
-      {"from": "要删除的文字", "to": ""}
+      {"from": "", "to": ""}
     ],
     "regex": {
       "pattern": "",
       "replacement": ""
     },
-    "prefix": "武则天",
+    "prefix": "法医秦明S3E",
     "suffix": "",
     "preserve_extension": true,
     "numbering": {
@@ -24,7 +24,7 @@
     }
   },
   "selectors": {
-    "file_row": "[class*='ant-table-row'], [element='tr']",
+    "file_row": "[class*='file-click-wrap']",
     "file_name": "[class*='filename-text'], [class*='filename']",
     "rename_menu": "text=重命名",
     "rename_input": "[class*='input-edit'], [element='input']"
